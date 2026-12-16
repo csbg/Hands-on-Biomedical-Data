@@ -430,8 +430,10 @@ boxplot(data, las=2) # look at the distribution of expression values
 ```
 
 ## Explore another dataset
+Now, find another dataset (other than GSE21713). Try to run the code above for this dataset.
+
 ![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 1.10:`
-Now, find another dataset (other than GSE21713). Try to run the code above for this dataset and then report the identified dataset (number of samples and conditions) you find. 
+Report the identified dataset ID as well as the number of samples in the different conditions. 
 
 Ultimately, you will download a dataset and analyze in the final assignment on [day 5](day5.md).
 
