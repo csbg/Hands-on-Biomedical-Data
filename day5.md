@@ -21,6 +21,14 @@
 * Don’t forget basic QC plots (sample correlation, p-value distribution,…)
 * Shortly discuss 1-2 top genes and/or enriched pathways
 
+*Note for the enrichment analysis:*
+If you used a human dataset, update your MSigDB by converting them to upper case(human genes) using the following code
+```R
+MSigDB <- lapply(MSigDB, toupper)
+```
+ALTERNATIVELY use the following file for the database instead of the one for mouse which you used in the previous days.
+https://github.com/csbg/Hands-on-Biomedical-Data/blob/main/data/MSigDB_human.rds
+
 ## Exercise details:
 
 ![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.2` (1 point) How many samples do you have. What are the conditions? Will you filter the dataset and focus on a subset of data?
@@ -34,13 +42,7 @@ Plot correlation heatmaps and MDS plots. Discuss the signal to noise ratio.
 Report your model matrix (heatmap) and describe each coefficient in terms of which conditions is going to compare.
 
 ![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.5` (3 points)
-Provide your vulcano plot and p-value distribution. Do you see significant differences? In which conditions (if you have many). How many significant genes do you find?
-If you used a human dataset, update your MSigDB by converting them to upper case(human genes) using the following code
-```R
-MSigDB <- lapply(MSigDB, toupper)
-```
-ALTERNATIVELY use the following file for the database instead of the one for mouse which you used in the previous days.
-https://github.com/csbg/Hands-on-Biomedical-Data/blob/main/data/MSigDB_human.rds
+Provide your vulcano plot and p-value distribution. Do you see significant differences? In which conditions (if you have many)? How many significant genes do you find? Is the p-value distribution expected?
 
 ![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.6` (3 points)
 Plot the (normalized) data for one and more significant genes and discuss whether the differences in the data fit to the statistics (log fold change and p-value) returned by Limma.
