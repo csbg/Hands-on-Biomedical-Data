@@ -23,16 +23,17 @@
 
 ## Exercise details:
 
-![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.1` (2 point)
-How many samples do you have. What are the conditions? Will you filter the dataset and focus on a subset of data? What range are the expression values? Are they counts or are they already normalized?
+![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.2` (1 point) How many samples do you have. What are the conditions? Will you filter the dataset and focus on a subset of data?
 
-![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.2` (3 points)
-Plot correlation heatmaps and MDS plots. Discuss the signal to noise ratio.
+![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.2` (1 point) What range are the expression values? Are they counts or are they already normalized?
 
 ![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.3` (3 points)
-Report your model matrix (heatmap) and describe each coefficient in terms of which conditions is going to compare.
+Plot correlation heatmaps and MDS plots. Discuss the signal to noise ratio.
 
 ![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.4` (3 points)
+Report your model matrix (heatmap) and describe each coefficient in terms of which conditions is going to compare.
+
+![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.5` (3 points)
 Provide your vulcano plot and p-value distribution. Do you see significant differences? In which conditions (if you have many). How many significant genes do you find?
 If you used a human dataset, update your MSigDB by converting them to upper case(human genes) using the following code
 ```R
@@ -41,12 +42,12 @@ MSigDB <- lapply(MSigDB, toupper)
 ALTERNATIVELY use the following file for the database instead of the one for mouse which you used in the previous days.
 https://github.com/csbg/Hands-on-Biomedical-Data/blob/main/data/MSigDB_human.rds
 
-![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.5` (3 points)
+![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.6` (3 points)
 Plot the (normalized) data for one and more significant genes and discuss whether the differences in the data fit to the statistics (log fold change and p-value) returned by Limma.
 
-![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.6` (3 points)
+![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.7` (3 points)
 Perform enrichment analysis. Are the results expected biologically (do you see expected pathways regulated)? (If you do not have significant genes, use the 50 or 100 genes with the biggest effects (based on log fold changes).)
 
-![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.7` (3 points)
+![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `Exercise 5.8` (3 points)
 Discuss 3 significant genes (or those with large changes) biologically / in the context of the dataset studied. Plot the data for those genes and plot or report their statistics (log fold change and p-value).
 
